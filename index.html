@@ -24,13 +24,27 @@
   <style>
     body {
       margin: 0;
-      background: #f5f3f1;
+      background:
+        radial-gradient(ellipse at center, #fffaf4 12%, transparent 73%),
+        radial-gradient(ellipse at top left, #f3d9c4, transparent 56%),
+        radial-gradient(ellipse at bottom right, #f1d0b8, transparent 56%),
+        #f5f3f1;
     }
     main {
+      position: relative;
+      isolation: isolate;
       display: grid;
       place-items: center;
       min-height: 100vh;
       min-height: 100dvh;
+    }
+    main::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(#8d4b2830 1px, transparent 1.4px) center / 20px 20px;
+      mask-image: radial-gradient(ellipse, transparent 26%, black 85%);
     }
     img, svg {
       width: min(66vw, 62vh, 24rem);
