@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="32 44 896 632" fill="#171717">
+  <title>Babaloo Games</title>
+  <defs>
+    <path id="star" d="M0-33 10-12 32-9 16 7 20 29 0 19-20 29-16 7-32-9-10-12Z"/>
+    <path id="B" fill-rule="evenodd" d="M69 408H108C135 408 152 422 152 446Q152 465 139 474Q155 484 155 504C155 531 136 545 109 545H69Q39 545 39 515V438Q39 408 69 408ZM73 432Q69 432 69 436V464H106C129 464 129 432 106 432ZM69 488V516Q69 520 73 520H107C130 520 130 488 107 488Z"/>
+    <path id="A" fill-rule="evenodd" d="M173 531V459C173 389 288 389 288 459V531C288 551 258 551 258 531V508H203V531C203 551 173 551 173 531ZM203 482H258V459C258 422 203 422 203 459Z"/>
+    <g id="O">
+      <path fill-rule="evenodd" d="M674 461C674 388 791 388 791 461V491C791 564 674 564 674 491ZM703 461V491C703 530 762 530 762 491V461C762 422 703 422 703 461Z"/>
+      <path fill="#ba5726" d="M710 441h22v23h-22z"/>
+    </g>
+  </defs>
+  <g id="stars" fill="#ba5726" stroke="#ba5726" stroke-linejoin="round" stroke-width="5">
+    <use xlink:href="#star" x="365" y="144"/>
+    <use xlink:href="#star" x="485" y="85"/>
+    <use xlink:href="#star" x="596" y="111"/>
+  </g>
+  <g id="mascot">
+    <path fill="#ba5726" d="M458 211h18v19h-18zM510 211h18v19h-18zM444 248h84v19h-84zM564 230h18v-37h36v37h-18v18h-18v19h-18z"/>
+    <path d="M425 155h121v19H425zM407 174h18v129h121V174h18v185h-36v-18h18v-19h-18v19h-18v-19h-49v19h-18v-19h-18v19h18v18h-36v-37h-36v-55h18v36h18v-36h-18v-19h18z"/>
+  </g>
+  <g id="babaloo">
+    <use xlink:href="#B"/><use xlink:href="#A"/>
+    <use xlink:href="#B" x="268"/><use xlink:href="#A" x="267"/>
+    <path d="M573 422C573 402 603 402 603 422V502Q603 520 621 520H656C673 520 673 545 656 545H618Q573 545 573 502Z"/>
+    <use xlink:href="#O"/><use xlink:href="#O" x="131"/>
+    <path fill="#ba5726" d="M791 391v-20h14v-15h14v-15h31v20h-16v14h-15v16z"/>
+  </g>
+  <g id="games">
+    <path d="M282 588h52v13h-52zM269 601h13v56h-13zM282 657h39v-22h-18v-13h31v48h-52z"/>
+    <path d="M371 588h38v13h-38zM358 601h13v30h38v-30h13v69h-13v-26h-38v26h-13z"/>
+    <path d="M446 670v-82h14v13h14v15h15v-15h15v-13h14v82h-14v-51h-15v16h-15v-16h-14v51z"/>
+    <path d="M541 588h64v13h-51v21h38v13h-38v22h51v13h-51v-13h-13z"/>
+    <path d="M640 588h39v13h-39zM679 601h14v11h-14zM627 601h13v21h-13zM640 622h39v13h-39zM679 635h14v22h-14zM627 645h13v12h-13zM640 657h39v13h-39z"/>
+  </g>
+</svg>
