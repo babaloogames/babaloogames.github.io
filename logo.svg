@@ -15,14 +15,18 @@
     <use xlink:href="#star" x="596" y="111"/>
   </g>
   <g id="mascot">
-    <path fill="#ba5726" d="M458 211h18v19h-18zM510 211h18v19h-18zM444 248h84v19h-84zM564 230h18v-37h36v37h-18v18h-18v19h-18z"/>
+    <path fill="#ba5726" d="M458 211h18v19h-18zM510 211h18v19h-18zM444 248h84v19h-84z"/>
+    <path id="hand" fill="#ba5726" d="M564 230h18v-37h36v37h-18v18h-18v19h-18z"/>
     <path d="M425 155h121v19H425zM407 174h18v129h121V174h18v185h-36v-18h18v-19h-18v19h-18v-19h-49v19h-18v-19h-18v19h18v18h-36v-37h-36v-55h18v36h18v-36h-18v-19h18z"/>
   </g>
   <g id="babaloo">
     <use xlink:href="#B"/><use xlink:href="#A"/>
     <use xlink:href="#B" x="268"/><use xlink:href="#A" x="267"/>
     <path d="M573 422C573 402 603 402 603 422V502Q603 520 621 520H656C673 520 673 545 656 545H618Q573 545 573 502Z"/>
-    <use xlink:href="#O"/><use xlink:href="#O" x="131"/>
+    <g id="eyes">
+      <use xlink:href="#O"/><use xlink:href="#O" x="131"/>
+    </g>
+    <path id="lids" opacity="0" d="M687 468h91a8 8 0 0 1 0 16h-91a8 8 0 0 1 0-16Zm131 0h91a8 8 0 0 1 0 16h-91a8 8 0 0 1 0-16Z"/>
     <path fill="#ba5726" d="M791 391v-20h14v-15h14v-15h31v20h-16v14h-15v16z"/>
   </g>
   <g id="games">
