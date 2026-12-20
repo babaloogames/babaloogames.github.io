@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#171717">
+  <title>Babaloo Games</title>
+  <rect width="16" height="16" rx="3" fill="#f5f3f1"/>
+  <path fill="#ba5726" d="M6 6h1v1H6zM9 6h1v1H9zM5 8h6v1H5zM13 7h1V6h1V4h-2v2h-1v2h1z"/>
+  <path d="M4 2h7v1H4zM3 3h1v8h7V3h1v11h-2v-1h1v-1h-1v1H9v-1H6v1H5v-1H4v1h1v1H3v-2H1V9h1v2h1V9H2V8h1z"/>
+</svg>
